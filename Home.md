@@ -1,1 +1,1 @@
-Welcome to the ecom-ast-ru wiki!
+Welcome to the Med-OS wiki!
